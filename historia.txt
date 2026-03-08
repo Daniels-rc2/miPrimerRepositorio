@@ -1,2 +1,4 @@
 Hola, esto es una prueba para saber que estamos en
-la partede working de git.
+la parte de working de git.
+
+Probando el git diff en la historia
