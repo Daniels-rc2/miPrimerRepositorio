@@ -1,1 +1,5 @@
 Este es un archivo de prueba para ir practicando el pasar archivos de GitHub a mi Términal
+
+=======================================================================================
+Que pasa máquina, esto es una prueba para ver que no se puede hacer un push sin antes hacer un pull
+en mi Téminal
